@@ -1,6 +1,6 @@
-# Marco Zero Tech
+# Marvin Tech
 
-Site da Marco Zero Tech: sites, landing pages e planilhas automatizadas para pequenos negócios.
+Site da Marvin Tech: sites, landing pages e planilhas automatizadas para pequenos negócios.
 
 **Acesse:** https://mvfa07-crypto.github.io/marco-zero-tech/
 
