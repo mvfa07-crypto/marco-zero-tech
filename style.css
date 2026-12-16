@@ -118,3 +118,9 @@ footer .wrap{padding-bottom:84px!important}
 .links a[aria-current=page]{color:var(--cy);background:rgba(34,211,238,.1);box-shadow:none;font-weight:500}
 @media(max-width:760px){.links{gap:2px;width:100%;justify-content:space-between;padding:3px}.links a:not(.btn){padding:7px 11px;font-size:14px}}
 @media(max-width:380px){.links a:not(.btn){padding:7px 8px;font-size:13.5px}}
+
+/* velocidade */
+header{backdrop-filter:none;background:#070B14}
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.15s}
+.cur{will-change:opacity}
