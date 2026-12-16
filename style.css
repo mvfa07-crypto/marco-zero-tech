@@ -124,3 +124,17 @@ header{backdrop-filter:none;background:#070B14}
 @view-transition{navigation:auto}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.15s}
 .cur{will-change:opacity}
+
+/* animação entre páginas */
+@view-transition{navigation:auto}
+header{view-transition-name:topo}
+.wa{view-transition-name:whats}
+.links a[aria-current=page]{view-transition-name:pilula}
+::view-transition-group(pilula){animation-duration:.35s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+::view-transition-old(root){animation:.18s ease-in both mz-sai}
+::view-transition-new(root){animation:.38s cubic-bezier(.2,.8,.2,1) .06s both mz-entra}
+@keyframes mz-sai{to{opacity:0;transform:translateY(-14px)}}
+@keyframes mz-entra{from{opacity:0;transform:translateY(22px)}}
+/* navegadores sem esse recurso: entrada suave ao abrir */
+@supports not (view-transition-name:a){body>*:not(header):not(.wa):not(.skip){animation:mz-entra .4s cubic-bezier(.2,.8,.2,1) both}}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
