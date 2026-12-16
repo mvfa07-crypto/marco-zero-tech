@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contato | Marco Zero Tech</title>
+<meta name="claude:search" content="Página de contato da Marco Zero Tech com WhatsApp, e-mail e um formulário que monta a mensagem e abre o WhatsApp para pedir orçamento.">
+<meta name="description" content="Página de contato da Marco Zero Tech com WhatsApp, e-mail e um formulário que monta a mensagem e abre o WhatsApp para pedir orçamento.">
+<meta name="theme-color" content="#070B14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='3' y='3' width='58' height='58' rx='15' fill='%230C1322' stroke='%2322D3EE' stroke-width='5'/%3E%3Ctext x='29' y='42' font-family='monospace' font-weight='700' font-size='26' text-anchor='middle'%3E%3Ctspan fill='%23E6EDF6'%3EM%3C/tspan%3E%3Ctspan fill='%2322D3EE'%3E0%3C/tspan%3E%3C/text%3E%3Crect x='46' y='22' width='4' height='22' rx='2' fill='%23A78BFA'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Marco Zero Tech">
+<meta property="og:title" content="Contato | Marco Zero Tech">
+<meta property="og:description" content="Página de contato da Marco Zero Tech com WhatsApp, e-mail e um formulário que monta a mensagem e abre o WhatsApp para pedir orçamento.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><span class="logo" aria-hidden="true"><span>M</span><span style="color:var(--cy)">0</span><span class="cur"></span></span><span>Marco Zero <span style="color:var(--cy)">Tech</span></span></a>
+    <nav class="links" aria-label="Páginas"><a href="index.html">Início</a><a href="servicos.html">Serviços</a><a href="projetos.html">Projetos</a><a href="sobre.html">Sobre</a><a href="contato.html" aria-current="page">Contato</a></nav>
+  </div>
+</header>
+<div id="conteudo"></div>
+<div class="wrap phead"><span class="kick">// contato</span><h1>Vamos tirar sua ideia do zero?</h1><p>Chame pelo WhatsApp, mande um e-mail ou use o formulário para montar sua mensagem.</p></div>
+<section id="contato" style="padding-top:8px">
+  <div class="wrap">
+    <div class="contact" style="margin-top:0">
+      <div class="card ways">
+        <p style="margin:0;color:var(--soft);font-size:17px">Orçamento sem compromisso. Respondo pelo WhatsApp ou por e-mail.</p>
+        <div class="way"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><div><small>WhatsApp</small><strong><a href="https://wa.me/5561992410235" target="_blank" rel="noopener" style="color:inherit">(61) 99241-0235</a></strong></div></div>
+        <div class="way"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#A78BFA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><div><small>E-mail</small><strong><a href="mailto:mvfa07@gmail.com" style="color:inherit">mvfa07@gmail.com</a></strong></div></div>
+        
+      </div>
+      <form id="f" class="card" novalidate>
+        <h3 style="font-size:24px">Monte sua mensagem</h3>
+        <label for="nome">Seu nome<input id="nome" name="nome" autocomplete="name" required></label>
+        <label for="servico">O que você precisa?
+          <select id="servico" name="servico"><option>Site ou landing page</option><option>Automação ou planilha</option><option>Ainda não sei, quero conversar</option></select>
+        </label>
+        <label for="msg">Conte um pouco sobre o seu negócio<textarea id="msg" name="msg" placeholder="Ex.: tenho uma loja de roupas e quero um site para mostrar os produtos"></textarea></label>
+        <button class="btn pri" type="submit">Preparar mensagem para o WhatsApp</button>
+        <div id="ok" role="status"><p>Sua mensagem está pronta. Toque no botão para abrir o WhatsApp e enviar.</p><a id="go" class="btn pri" href="https://wa.me/5561992410235" target="_blank" rel="noopener">Enviar pelo WhatsApp</a></div>
+      </form>
+    </div>
+  </div>
+</section>
+<footer style="border-top:1px solid #1A2438;margin-top:24px">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding-block:24px 96px;font-size:14px;color:var(--mute)">
+    <span>© 2026 Marco Zero Tech · Marcos Abreu</span><span style="font-family:var(--mono)">feito do zero</span>
+  </div>
+</footer>
+<a class="wa" href="https://wa.me/5561992410235?text=Ol%C3%A1%2C%20Marcos!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.6A8.4 8.4 0 1 1 21 11.5z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.6-2-.9-.8.9a4 4 0 0 1-2.1-2.1l.9-.8-.9-2z"/></svg>WhatsApp</a>
+<script>
+{
+  const f = document.getElementById('f'), ok = document.getElementById('ok'), go = document.getElementById('go');
+  const nome = document.getElementById('nome'), sv = document.getElementById('servico'), msg = document.getElementById('msg');
+  document.querySelectorAll('[data-svc]').forEach(a => a.addEventListener('click', () => { sv.value = a.dataset.svc; }));
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    if (!nome.value.trim()) { nome.focus(); nome.setAttribute('aria-invalid', 'true'); return; }
+    nome.removeAttribute('aria-invalid');
+    const texto = `Olá, Marcos! Meu nome é ${nome.value.trim()}. Tenho interesse em: ${sv.value}.` + (msg.value.trim() ? `\n\n${msg.value.trim()}` : '');
+    go.href = 'https://wa.me/5561992410235?text=' + encodeURIComponent(texto);
+    ok.style.display = 'block';
+    go.focus();
+  });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
